@@ -1,0 +1,1 @@
+// Lambda function to process location updates from Kinesis.

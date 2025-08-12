@@ -1,0 +1,1 @@
+// Terraform configuration for Kinesis, Lambda, DynamoDB, and API Gateway.
